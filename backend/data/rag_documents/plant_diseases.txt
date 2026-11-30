@@ -1,0 +1,155 @@
+"""
+AgriGuard AI — RAG Agricultural Documents
+Curated plant disease knowledge base for FAISS indexing.
+Sources: ICAR guidelines, CABI Crop Protection Compendium, FAO Plant Disease Management
+"""
+
+=== TOMATO LATE BLIGHT (Phytophthora infestans) ===
+Source: ICAR_Disease_Management_Guide.txt
+
+Late blight is one of the most devastating diseases of tomato and potato, caused by the oomycete Phytophthora infestans. The disease is favoured by cool, moist conditions with temperatures between 10-25°C and relative humidity above 90%.
+
+Symptoms: Water-soaked lesions on leaves that rapidly turn brown-black with white sporulation on the undersides under humid conditions. Stems may show brown-black streaks. Fruits develop firm brown rot.
+
+Yield Impact: Late blight can cause 20-100% crop losses if untreated. In epidemic conditions under high humidity and rainfall, entire fields can be destroyed within 7-10 days.
+
+Management:
+1. Chemical Control: Apply mancozeb (0.25%) or metalaxyl-mancozeb (0.25%) at first sign of disease. Repeat every 7-10 days. Cymoxanil + mancozeb combination provides systemic + protectant activity.
+2. Cultural Practices: Avoid overhead irrigation. Improve field drainage. Remove and destroy infected plant debris. Maintain plant spacing for air circulation.
+3. Biological Control: Trichoderma viride soil application can reduce inoculum. Pseudomonas fluorescens foliar spray may help as a preventive measure.
+4. Resistant Varieties: Use varieties with Phytophthora resistance genes (Ph-1, Ph-2, Ph-3). Consult your local agricultural extension for varieties suited to your region.
+5. Monitoring: Scout fields twice weekly during high-risk periods (after rain events, in cool weather).
+
+Source: Indian Council of Agricultural Research (ICAR), All India Coordinated Research Project on Vegetable Crops.
+
+=== TOMATO EARLY BLIGHT (Alternaria solani) ===
+Source: ICAR_Disease_Management_Guide.txt
+
+Early blight caused by Alternaria solani is a common fungal disease affecting tomato and potato. It is favoured by warm temperatures (24-29°C) and alternating wet-dry periods.
+
+Symptoms: Characteristic concentric ring lesions (target-board pattern) on older leaves first. Lesions are brown with yellow halo. Severe infection causes defoliation.
+
+Yield Impact: 10-50% yield loss depending on severity and timing. Early infections during fruit development cause maximum economic damage.
+
+Management:
+1. Chemical Control: Mancozeb (75 WP) at 2.5 g/L or Iprodione (50 WP) at 1 g/L. Apply at 7-10 day intervals during wet periods.
+2. Cultural: Crop rotation (3-year break from solanaceous crops). Remove infected lower leaves. Stake plants for better air circulation.
+3. Seed Treatment: Hot water treatment (50°C for 25 minutes) reduces seed-borne inoculum.
+4. Nutrition: Maintain adequate potassium levels — potassium-deficient plants are more susceptible.
+
+Source: CABI Crop Protection Compendium, Alternaria solani datasheet.
+
+=== POTATO LATE BLIGHT (Phytophthora infestans) ===
+Source: FAO_Plant_Disease_Management.txt
+
+Potato late blight is historically the most economically important plant disease globally (caused the Irish famine of 1845-1849). Modern strains (A2 mating type) are more aggressive.
+
+Yield Impact: 30-100% loss. Critical disease requiring immediate intervention at first sign.
+
+Management:
+1. Fungicides: Apply protectant fungicide (chlorothalonil, mancozeb) preventively before disease onset. Switch to systemic fungicides (cymoxanil, fluopicolide, ametoctradin) when disease appears.
+2. Decision Support: Disease forecasting models (BLITECAST, SIMCAST) help determine spray timing based on temperature and leaf wetness hours.
+3. Seed Selection: Use certified disease-free seed tubers. Inspect tubers before planting.
+4. Haulm Destruction: Destroy potato haulms (tops) 2 weeks before harvest to prevent tuber infection.
+
+Source: FAO Plant Production and Protection Division.
+
+=== CORN / MAIZE NORTHERN LEAF BLIGHT (Exserohilum turcicum) ===
+Source: PlantVillage_Disease_Atlas.txt
+
+Northern Leaf Blight (NLB) is caused by the fungus Exserohilum turcicum. It is most severe in areas with moderate temperatures (18-27°C) and high humidity.
+
+Symptoms: Long, elliptical, grayish-green to tan lesions on leaves. Lesions can be 2.5-15 cm long. Severe infections can cause significant defoliation.
+
+Yield Impact: 20-50% yield loss in susceptible varieties under epidemic conditions.
+
+Management:
+1. Resistant Varieties: Plant hybrids with Ht1, Ht2, Ht3, or HtN resistance genes.
+2. Fungicides: Propiconazole, azoxystrobin, or pyraclostrobin applied at VT to R1 stage.
+3. Crop Rotation: Reduces inoculum. Minimum 1-year break from corn.
+4. Tillage: Incorporate infected crop residue to reduce surface inoculum.
+
+=== CORN COMMON RUST (Puccinia sorghi) ===
+Source: PlantVillage_Disease_Atlas.txt
+
+Common rust is caused by the obligate parasite Puccinia sorghi. Pustules release orange-red urediniospores that spread rapidly under cool, humid conditions.
+
+Yield Impact: 5-20% in most seasons; can reach 40% in severe epidemics with late planting.
+
+Management:
+1. Fungicide Application: Propiconazole or triazole fungicides applied when 5% of plants show pustules on upper leaves.
+2. Hybrid Selection: Use resistant hybrids — rust resistance is widely available in modern corn genetics.
+3. Planting Date: Early planting often avoids peak rust pressure.
+
+=== TOMATO BACTERIAL SPOT (Xanthomonas vesicatoria) ===
+Source: ICAR_Disease_Management_Guide.txt
+
+Bacterial spot is caused by Xanthomonas vesicatoria and related species. Disease is favoured by warm temperatures (25-30°C), high humidity, and rain splash.
+
+Symptoms: Small, water-soaked spots on leaves that turn brown with yellow halos. On fruits, raised, scabby lesions reduce market value significantly.
+
+Yield Impact: 10-40% loss through defoliation and fruit blemishing.
+
+Management:
+1. Copper-based Bactericides: Apply copper hydroxide or copper oxychloride (2-3 g/L) preventively. Add mancozeb to improve efficacy.
+2. Seed Treatment: Hot water treatment (50°C for 25 min) or sodium hypochlorite seed soak.
+3. Avoid overhead irrigation. Remove infected plant material.
+4. No effective systemic bactericide available — cultural and preventive measures are primary management tools.
+
+=== GRAPE BLACK ROT (Guignardia bidwellii) ===
+Source: CABI_Crop_Protection_Compendium.txt
+
+Black rot is one of the most serious fungal diseases of grapes, caused by Guignardia bidwellii. Critical infection periods are during wet weather when temperatures are 15-29°C.
+
+Yield Impact: 20-80% berry loss if untreated during critical periods.
+
+Management:
+1. Fungicides: Mancozeb, captan, or myclobutanil applied from pre-bloom through 4-5 weeks after bloom (critical period).
+2. Sanitation: Remove mummified berries and infected shoots — major overwintering inoculum sources.
+3. Canopy Management: Shoot positioning and leaf removal improve spray penetration and reduce humidity.
+
+=== APPLE SCAB (Venturia inaequalis) ===
+Source: CABI_Crop_Protection_Compendium.txt
+
+Apple scab is the most economically important disease of apples worldwide, caused by Venturia inaequalis. Infection requires wet conditions during cool spring temperatures.
+
+Yield Impact: 10-70% reduction in marketable fruit quality.
+
+Management:
+1. Fungicide Program: Protectant (mancozeb, captan) during ascospore season; systemic (triazoles, strobilurins) for curative activity within 48-96 hours after infection.
+2. Disease Forecasting: Use degree-day models (Mills table) to time spray applications based on temperature and leaf wetness duration.
+3. Sanitation: Urea spray on fallen leaves to accelerate decomposition and reduce ascospore production.
+
+=== CITRUS GREENING / HUANGLONGBING (HLB) (Candidatus Liberibacter asiaticus) ===
+Source: FAO_Plant_Disease_Management.txt
+
+Huanglongbing (HLB) or Citrus Greening is considered the most serious citrus disease globally. Caused by the bacterium Candidatus Liberibacter asiaticus, transmitted by the Asian citrus psyllid (Diaphorina citri).
+
+Symptoms: Blotchy mottle leaf pattern (asymmetric yellowing), small lopsided fruits, bitter off-flavor. No cure exists — infected trees decline and die within 5-10 years.
+
+Yield Impact: 20-100% loss. Trees become uneconomical within 3-5 years of infection.
+
+Management:
+1. Psyllid Control: Imidacloprid or spirotetramat systemic insecticides to control the psyllid vector.
+2. Remove Infected Trees: Promptly remove and destroy infected trees to reduce inoculum and psyllid population.
+3. Use Certified Disease-Free Nursery Stock: Only plant from certified clean sources.
+4. Regional Coordination: HLB management requires area-wide coordination — contact your state horticulture department.
+
+IMPORTANT: There is no cure for HLB. Management focuses on slowing spread through vector control and tree removal.
+
+=== GENERAL PRINCIPLES OF INTEGRATED PEST MANAGEMENT (IPM) ===
+Source: ICAR_IPM_Guidelines.txt
+
+Integrated Pest Management (IPM) combines biological, cultural, physical, and chemical tools to minimize economic, health, and environmental risks.
+
+Core IPM Principles:
+1. Monitor and identify pests correctly before making treatment decisions.
+2. Establish economic threshold — determine when pest levels justify treatment cost.
+3. Prevent problems through crop rotation, resistant varieties, and cultural practices.
+4. Use biological controls (predators, parasites, pathogens) where available.
+5. Apply pesticides only when monitoring indicates they are needed. Select the least harmful effective product.
+6. Evaluate results — keep records of what worked and what didn't.
+
+For all treatment decisions: Consult your local Krishi Vigyan Kendra (KVK) or state agricultural extension service for region-specific, crop-specific recommendations and currently registered products in your state.
+
+Source: ICAR, National Institute of Plant Health Management (NIPHM).
